@@ -81,7 +81,6 @@ class MSMEBackendTester:
         if success and 'access_token' in response:
             self.token = response['access_token']
             self.user_id = response.get('user', {}).get('id')
-            print(f"🔑 Token received: {self.token[:20]}...")
             self.log_test("User Login", True)
             return True
         else:
