@@ -40,10 +40,6 @@ class MSMEBackendTester:
         if files:
             headers.pop('Content-Type', None)  # Let requests set it for multipart
 
-        print(f"🌐 {method} {url}")
-        if self.token:
-            print(f"🔑 Using token: {self.token[:20]}...")
-
         try:
             if method == 'GET':
                 response = requests.get(url, headers=headers)
@@ -57,12 +53,10 @@ class MSMEBackendTester:
             elif method == 'DELETE':
                 response = requests.delete(url, headers=headers)
 
-            print(f"📊 Response: {response.status_code}")
             success = response.status_code == expected_status
             return success, response.json() if response.content else {}, response.status_code
 
         except Exception as e:
-            print(f"💥 Exception: {str(e)}")
             return False, {"error": str(e)}, 0
 
     def test_seed_sample_data(self):
