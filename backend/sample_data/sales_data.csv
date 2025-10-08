@@ -1,0 +1,11 @@
+date,product_name,category,quantity_sold,unit_price,customer_id,sales_rep,region
+2024-01-01,LED Bulb 9W,Electronics,25,150.0,CUST001,John Smith,North
+2024-01-01,Office Chair,Furniture,3,4500.0,CUST002,Jane Doe,South
+2024-01-02,A4 Paper Ream,Stationery,15,280.0,CUST003,Bob Wilson,East
+2024-01-02,Power Cable 3m,Electronics,8,75.0,CUST001,John Smith,North
+2024-01-03,Pen Set (10 pcs),Stationery,12,120.0,CUST004,Alice Brown,West
+2024-01-04,LED Bulb 9W,Electronics,30,150.0,CUST005,John Smith,North
+2024-01-05,Office Chair,Furniture,2,4500.0,CUST006,Jane Doe,South
+2024-01-06,A4 Paper Ream,Stationery,20,280.0,CUST007,Bob Wilson,East
+2024-01-07,Power Cable 3m,Electronics,12,75.0,CUST008,John Smith,North
+2024-01-08,Pen Set (10 pcs),Stationery,18,120.0,CUST009,Alice Brown,West
