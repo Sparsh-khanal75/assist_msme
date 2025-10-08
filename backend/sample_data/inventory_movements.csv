@@ -1,0 +1,11 @@
+timestamp,sku,movement_type,quantity,reference_number,notes
+2024-01-01 10:00:00,ELEC001,stock_in,100,PO-2024-001,Initial stock
+2024-01-01 14:30:00,ELEC001,stock_out,25,SO-2024-001,Sale to customer
+2024-01-02 09:15:00,FURN001,stock_in,10,PO-2024-002,Restock furniture
+2024-01-02 16:45:00,FURN001,stock_out,3,SO-2024-002,Bulk order
+2024-01-03 11:20:00,STAT001,stock_in,50,PO-2024-003,Stationery restock
+2024-01-03 13:10:00,STAT001,stock_out,15,SO-2024-003,Office supplies
+2024-01-04 08:30:00,ELEC002,stock_in,25,PO-2024-004,Cable inventory
+2024-01-04 15:20:00,ELEC002,stock_out,8,SO-2024-004,Customer order
+2024-01-05 12:00:00,STAT002,stock_in,30,PO-2024-005,Pen sets arrived
+2024-01-05 17:30:00,STAT002,stock_out,12,SO-2024-005,Bulk stationery order
