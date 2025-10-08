@@ -96,13 +96,20 @@ class MSMEBackendTester:
             "password": "testpass123"
         }
         
+        # Save current token
+        original_token = self.token
+        
         success, response, status = self.make_request('POST', 'auth/signup', signup_data)
         
         if success and 'access_token' in response:
             self.log_test("User Signup", True)
+            # Restore original token for subsequent tests
+            self.token = original_token
             return True
         else:
             self.log_test("User Signup", False, f"Status: {status}, Response: {response}")
+            # Restore original token even on failure
+            self.token = original_token
             return False
 
     def test_inventory_stats(self):
