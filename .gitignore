@@ -82,3 +82,8 @@ android-sdk/
 .env
 .env.*
 !.env.example
+
+# local database and uploaded files
+backend/*.db
+backend/uploads/
+backend/analysis_results/
