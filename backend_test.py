@@ -8,7 +8,7 @@ import tempfile
 import os
 
 class MSMEBackendTester:
-    def __init__(self, base_url="https://msme-supply-chain.preview.emergentagent.com"):
+    def __init__(self, base_url=os.getenv("API_BASE_URL", "http://localhost:8001")):
         self.base_url = base_url
         self.api_url = f"{base_url}/api"
         self.token = None

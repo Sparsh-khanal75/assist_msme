@@ -38,6 +38,7 @@ JWT_ALGORITHM = os.getenv("JWT_ALGORITHM", "HS256")
 
 # LLM setup
 LLM_HOST = os.getenv("LLM_HOST", "http://localhost:11434")
+LLM_MODEL = os.getenv("LLM_MODEL", "llama3.1:8b")
 
 # Create FastAPI app
 app = FastAPI(title="MSME Supply Chain Management", version="1.0.0")
@@ -363,7 +364,7 @@ async def call_local_llm(prompt: str) -> str:
         response = requests.post(
             f"{LLM_HOST}/api/generate",
             json={
-                "model": "llama3.1:8b",
+                "model": LLM_MODEL,
                 "prompt": prompt,
                 "stream": False
             },
